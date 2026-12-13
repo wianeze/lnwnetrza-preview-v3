@@ -1,0 +1,373 @@
+﻿<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <title>Architekt wnętrz Wrocław – mieszkania i domy | LN Wnętrza</title>
+  <meta name="description" content="LN Wnętrza – architektki wnętrz z Wrocławia. Projektowanie wnętrz mieszkań i domów: koncepcja, wizualizacje 3D, dokumentacja i nadzór. Wrocław i cała Polska." />
+  <link rel="canonical" href="https://lnwnetrza.pl/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="LN Wnętrza" />
+  <meta property="og:locale" content="pl_PL" />
+  <meta property="og:url" content="https://lnwnetrza.pl/" />
+  <meta property="og:title" content="LN Wnętrza – projektowanie wnętrz mieszkań i domów, Wrocław" />
+  <meta property="og:description" content="Architektki wnętrz z Wrocławia. Koncepcja, wizualizacje 3D, dokumentacja i nadzór – prowadzimy inwestycje od koncepcji po realizację." />
+  <meta name="twitter:card" content="summary" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "@id": "https://lnwnetrza.pl/#pracownia",
+    "name": "LN Wnętrza",
+    "alternateName": "LN Architektura & Wnętrza",
+    "description": "Pracownia architektury wnętrz z Wrocławia. Projekty mieszkań, domów, apartamentów i wnętrz usługowych: konsultacje projektowe, inwentaryzacja, kompleksowe projekty wnętrz, nadzór nad realizacją i home staging.",
+    "url": "https://lnwnetrza.pl/",
+    "telephone": "+48 694 679 695",
+    "email": "biuro.lnwnetrza@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "ul. Kraińskiego 16",
+      "addressLocality": "Wrocław",
+      "addressCountry": "PL"
+    },
+    "hasMap": "https://www.google.com/maps/search/?api=1&query=Ksi%C4%99dza+Wincentego+Krai%C5%84skiego+16%2C+Wroc%C5%82aw",
+    "areaServed": [
+      {
+        "@type": "City",
+        "name": "Wrocław"
+      },
+      {
+        "@type": "Country",
+        "name": "Polska"
+      }
+    ],
+    "sameAs": [
+      "https://www.instagram.com/lnwnetrza/",
+      "https://www.facebook.com/LNwnetrza/"
+    ]
+  }
+  </script>
+  <meta name="theme-color" content="#090b0b" />
+  <script>
+(function(){
+  /* Prezentacja hero (Release 1.2): realizacja, zdjęcie z jej galerii, warianty 800/1200(/1600), kadr desktop (pd) i telefon (pm).
+     Losowe pierwsze zdjęcie; wcześnie pobierane (preload) jest tylko ono. Zmiana tego bloku = nowy skrót CSP w server/lhpl.htaccess. */
+  var slides=[
+    {s:'ksiecia-witolda',t:'Księcia Witolda',i:'assets/projects/ksiecia-witolda/04.webp',w:1900,b:'assets/hero/slides/ksiecia-witolda-04',v:[800,1200,1600],pd:'60% 52%',pm:'50% 50%',a:'Kuchnia z kamienną wyspą i mosiężnym okapem — realizacja Księcia Witolda'},
+    {s:'bernardynska',t:'Bernardyńska',i:'assets/projects/bernardynska/05.webp',w:1600,b:'assets/hero/slides/bernardynska-05',v:[800,1200],pd:'50% 45%',pm:'63% 50%',a:'Salon z zielonymi panelami, obrazem z koniem i stolikiem z kamienia — realizacja Bernardyńska'},
+    {s:'apartament-bulwary',t:'Apartament Bulwary',i:'assets/projects/apartament-bulwary/cover.webp',w:1600,b:'assets/hero/slides/apartament-bulwary-cover',v:[800,1200],pd:'55% 60%',pm:'56% 50%',a:'Kuchnia z granatową zabudową, wyspą i hokerami — realizacja Apartament Bulwary'},
+    {s:'jodlowa-1',t:'Jodłowa I',i:'assets/projects/jodlowa-1/cover.webp',w:1600,b:'assets/hero/slides/jodlowa-1-cover',v:[800,1200],pd:'50% 55%',pm:'30% 50%',a:'Salon z rudą aksamitną sofą i tapetą z motywem ptaków — realizacja Jodłowa I'},
+    {s:'jodlowa-2',t:'Jodłowa II',i:'assets/projects/jodlowa-2/cover.webp',w:1600,b:'assets/hero/slides/jodlowa-2-cover',v:[800,1200],pd:'50% 55%',pm:'30% 50%',a:'Salon na poddaszu z beżową sofą, jadalnią i aneksem kuchennym z marmurem — realizacja Jodłowa II'}
+  ];
+  /* Telefon (< 768 px): pionowy kadr -m.webp (wycinek w miejscu pm, pełna rozdzielczość) zamiast całego poziomego zdjęcia. */
+  function mob(){return !!(window.matchMedia&&matchMedia('(max-width: 767px)').matches);}
+  function srcset(x){return x.v.map(function(w){return x.b+'-'+w+'.webp '+w+'w';}).concat(x.i+' '+x.w+'w').join(', ');}
+  function set(el,x){if(mob()){el.removeAttribute('srcset');el.removeAttribute('sizes');el.src=x.b+'-m.webp';el.style.setProperty('--pos-m','50% 50%');}else{el.sizes='100vw';el.srcset=srcset(x);el.src=x.b+'-1200.webp';el.style.setProperty('--pos-m',x.pm);}el.alt=x.a;el.style.setProperty('--pos-d',x.pd);}
+  var i=Math.floor(Math.random()*slides.length),x=slides[i],l=document.createElement('link');
+  l.rel='preload';l.as='image';l.setAttribute('fetchpriority','high');
+  if(mob()){l.href=x.b+'-m.webp';}else{l.setAttribute('imagesrcset',srcset(x));l.setAttribute('imagesizes','100vw');l.href=x.b+'-1200.webp';}
+  document.head.appendChild(l);
+  window.LN_HERO={slides:slides,index:i,set:set};
+})();
+  </script>
+  <link rel="stylesheet" href="styles/main.css?v=210" />
+  <noscript><style>.reveal{opacity:1 !important;transform:none !important}</style></noscript>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = window.gtag || function(){ window.dataLayer.push(arguments); };
+    window.gtag('consent', 'default', {
+      analytics_storage: 'denied',
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied'
+    });
+    window.gtag('set', 'ads_data_redaction', true);
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Przejdź do treści</a>
+
+  <header class="site-header" id="siteHeader">
+    <a class="site-header__logo" href="#start" aria-label="LN Wnętrza – strona główna">
+      <img src="assets/NOWE ASSETY/transparent-logo.png" alt="LN Architektura i Wnętrza" width="320" height="320">
+    </a>
+    <span class="site-header__wordmark" aria-hidden="true">LN <small>architektura &amp; wnętrza</small></span>
+    <span class="site-header__social">
+      <a class="social-icon" href="https://www.instagram.com/lnwnetrza/" target="_blank" rel="noreferrer" aria-label="Instagram LN Wnętrza"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><defs><linearGradient id="igGradHeader" x1="0" x2="1" y1="1" y2="0"><stop offset="0" stop-color="#feda75"/><stop offset=".28" stop-color="#fa7e1e"/><stop offset=".55" stop-color="#d62976"/><stop offset=".78" stop-color="#962fbf"/><stop offset="1" stop-color="#4f5bd5"/></linearGradient></defs><g fill="none" stroke="url(#igGradHeader)" stroke-width="1.9"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1"/></g></svg></a>
+      <a class="social-icon" href="https://www.facebook.com/LNwnetrza/" target="_blank" rel="noreferrer" aria-label="Facebook LN Wnętrza"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#1877F2" d="M14.2 8.2H16V5.3c-.3 0-1.4-.1-2.6-.1-2.6 0-4.4 1.6-4.4 4.6v2.6H6.2v3.2H9V23h3.4v-7.4h2.8l.5-3.2h-3.3V10c0-.9.3-1.8 1.8-1.8Z"/></svg></a>
+    </span>
+    <nav class="site-nav" id="siteMenu" aria-label="Nawigacja główna">
+      <ol class="site-nav__list">
+        <li><a href="#realizacje"><span class="site-nav__no" aria-hidden="true">01</span>Realizacje</a></li>
+        <li><a href="#publikacje"><span class="site-nav__no" aria-hidden="true">02</span>Publikacje</a></li>
+        <li><a href="#oferta"><span class="site-nav__no" aria-hidden="true">03</span>Oferta</a></li>
+        <li><a href="#pracownia"><span class="site-nav__no" aria-hidden="true">04</span>Pracownia</a></li>
+        <li><a href="#kontakt"><span class="site-nav__no" aria-hidden="true">05</span>Kontakt</a></li>
+      </ol>
+      <div class="site-nav__contact">
+        <p class="eyebrow">Kontakt</p>
+        <a href="mailto:biuro.lnwnetrza@gmail.com">biuro.lnwnetrza@gmail.com</a>
+        <a href="tel:+48694679695">694 679 695</a>
+        <span class="site-nav__social">
+          <a href="https://www.instagram.com/lnwnetrza/" target="_blank" rel="noreferrer" aria-label="Instagram LN Wnętrza">Instagram</a>
+          <a href="https://www.facebook.com/LNwnetrza/" target="_blank" rel="noreferrer" aria-label="Facebook LN Wnętrza">Facebook</a>
+        </span>
+      </div>
+    </nav>
+    <a class="site-header__cta topbar__cta" href="#kontakt" data-analytics-cta="topbar">Umów konsultację</a>
+    <button class="site-header__menu" id="navToggleMobile" type="button" aria-label="Otwórz menu" aria-expanded="false" aria-controls="siteMenu"><span class="site-header__menuLabel" aria-hidden="true">Menu</span><span class="site-header__menuIcon" aria-hidden="true"></span></button>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="start" aria-labelledby="heroTitle">
+      <div class="hero__text">
+        <p class="eyebrow hero__eyebrow">Pracownia architektury wnętrz<span class="hero__eyebrowCity"> <span aria-hidden="true">·</span> Wrocław</span></p>
+        <h1 class="hero__title" id="heroTitle"><span>Równowaga</span> <span>między pięknem</span> <span>a funkcjonalnością.</span></h1>
+        <p class="hero__lead">Projektujemy mieszkania, domy, apartamenty i wnętrza usługowe — od koncepcji po realizację. Każde wnętrze powstaje indywidualnie, z dbałością o najmniejszy detal.</p>
+        <div class="hero__actions">
+          <a class="btn btn--dark" href="#kontakt" data-analytics-cta="hero">Umów konsultację</a>
+          <a class="btn-link" href="#realizacje">Zobacz realizacje</a>
+        </div>
+        <p class="hero__contact"><a href="tel:+48694679695">694 679 695</a><a href="mailto:biuro.lnwnetrza@gmail.com">biuro.lnwnetrza@gmail.com</a></p>
+        <div class="hero__show" aria-label="Prezentacja realizacji">
+          <button class="hero__project" id="heroProject" type="button"><span class="hero__projectLabel">Realizacja</span><span class="hero__projectName" id="heroProjectName">Księcia Witolda</span><span class="hero__projectOpen"> — otwórz galerię</span></button>
+          <div class="hero__controls">
+            <span class="hero__count" id="heroCount" aria-live="off">01 / 05</span>
+            <button class="hero__ctrl hero__ctrl--prev" id="heroPrev" type="button" aria-label="Poprzednia realizacja"></button>
+            <button class="hero__ctrl hero__ctrl--toggle" id="heroToggle" type="button" aria-label="Zatrzymaj prezentację" aria-pressed="false"></button>
+            <button class="hero__ctrl hero__ctrl--next" id="heroNext" type="button" aria-label="Następna realizacja"></button>
+          </div>
+          <span class="hero__progress" aria-hidden="true"></span>
+        </div>
+        <dl class="hero__facts" aria-label="Najważniejsze informacje">
+          <div><dt>10+</dt><dd>lat doświadczenia</dd></div>
+          <div><dt>Wrocław</dt><dd>i cała Polska</dd></div>
+          <div><dt>Od A do Z</dt><dd>projekt, dokumentacja, nadzór</dd></div>
+        </dl>
+      </div>
+      <div class="hero__media" id="heroShow" role="group" aria-roledescription="prezentacja" aria-label="Wybrane realizacje LN Wnętrza">
+        <img class="hero__slide is-active" id="heroSlideA" alt="" width="1900" height="1266" fetchpriority="high" decoding="async">
+        <img class="hero__slide" id="heroSlideB" alt="" width="1900" height="1266" decoding="async">
+        <noscript><img class="hero__slide is-active" src="assets/hero/slides/ksiecia-witolda-04-1200.webp" alt="Kuchnia z kamienną wyspą i mosiężnym okapem — realizacja Księcia Witolda" width="1200" height="800"></noscript>
+      </div>
+      <script>
+(function(){var H=window.LN_HERO;if(!H)return;var x=H.slides[H.index];H.set(document.getElementById('heroSlideA'),x);document.getElementById('heroProjectName').textContent=x.t;document.getElementById('heroCount').textContent=('0'+(H.index+1)).slice(-2)+' / '+('0'+H.slides.length).slice(-2);})();
+      </script>
+    </section>
+
+    <section class="work section" id="realizacje" aria-labelledby="workTitle">
+      <header class="section-head reveal">
+        <span class="section-head__no" aria-hidden="true">01</span>
+        <p class="eyebrow">Realizacje</p>
+        <h2 id="workTitle">Każde wnętrze to historia miejsca i&nbsp;ludzi.</h2>
+        <p class="section-head__aside">Wybrane mieszkania, domy i apartamenty. Kliknij zdjęcie, aby otworzyć galerię.</p>
+      </header>
+      <div class="work__featured" id="projectsFeatured"></div>
+      <p class="work__divider eyebrow reveal"><span>Pozostałe realizacje</span></p>
+      <div class="work__grid" id="projectsGrid"></div>
+      <div class="work__cta reveal">
+        <p>Planujesz urządzenie mieszkania lub domu? Opowiedz nam o swoim wnętrzu.</p>
+        <a class="btn btn--dark" href="#kontakt" data-analytics-cta="portfolio">Umów konsultację</a>
+      </div>
+    </section>
+
+    <section class="press section" id="publikacje" aria-labelledby="pressTitle">
+      <span class="anchor-alias" id="docenili-nas" aria-hidden="true"></span>
+      <header class="section-head section-head--dark reveal">
+        <span class="section-head__no" aria-hidden="true">02</span>
+        <p class="eyebrow">Publikacje</p>
+        <h2 id="pressTitle">Nasze realizacje w mediach</h2>
+      </header>
+      <ol class="press-list reveal">
+        <li><a class="press-card press-row" href="https://projects.porcelanosagrupo.com/project/1245?fbclid=PAdGRleASbkkNleHRuA2FlbQIxMQABp-mLE3p8IcEJlyNBnCl5EpFV6b5J4ShSJaRGJNg3xu3IIo6lfBKjd2wEflia_aem_XB11ZqL_hcdL3sZpLQIS3Q#projectdata" target="_blank" rel="noreferrer" aria-label="Porcelanosa"><span class="press-row__no" aria-hidden="true">01</span><span class="press-row__name">Porcelanosa</span><span class="press-row__desc">Realizacja LN pokazana w kontekście materiałów Porcelanosa i eleganckich, ponadczasowych rozwiązań wykończeniowych.</span><span class="press-row__action" aria-hidden="true">Otwórz publikację</span></a></li>
+        <li><a class="press-card press-row" href="https://decoration.elle.pl/wnetrza/jasne-wnetrza-miekkie-tkaniny-i-organiczne-inspiracje-to-mieszkanie-udowadnia-ze-bez-nigdy-sie-nie-nudzi/" target="_blank" rel="noreferrer" aria-label="ELLE Decoration"><span class="press-row__no" aria-hidden="true">02</span><span class="press-row__name">ELLE Decoration</span><span class="press-row__desc">Publikacja apartamentu, który pokazuje, że beżowe wnętrze może być pełne głębi, miękkości i charakteru.</span><span class="press-row__action" aria-hidden="true">Otwórz publikację</span></a></li>
+        <li><a class="press-card press-row" href="https://publuu.com/flip-book/53288/2255226/page/18" target="_blank" rel="noreferrer" aria-label="Wnętrza Domów"><span class="press-row__no" aria-hidden="true">03</span><span class="press-row__name">Wnętrza Domów</span><span class="press-row__desc">„Harmonia faktur i materiałów w ponadczasowym wydaniu” - projekt LN zaprezentowany w magazynie wnętrzarskim.</span><span class="press-row__action" aria-hidden="true">Otwórz publikację</span></a></li>
+        <li><a class="press-card press-row" href="https://stylowi.pl/mag/jak-okap-kuchenny-potrafi-odmienic-wnetrze/" target="_blank" rel="noreferrer" aria-label="MAG Stylowi.pl"><span class="press-row__no" aria-hidden="true">04</span><span class="press-row__name">MAG Stylowi.pl</span><span class="press-row__desc">Realizacja kuchni LN pokazana jako przykład wnętrza, w którym funkcjonalny detal staje się częścią eleganckiej kompozycji.</span><span class="press-row__action" aria-hidden="true">Otwórz publikację</span></a></li>
+        <li><a class="press-card press-row" href="https://magazif.com/projekty-wnetrz/wnetrza-mieszkalne/projekty-apartamentow/apartament-na-bulwarach-ksiazecych-od-ln-architektura-i-wnetrza/" target="_blank" rel="noreferrer" aria-label="MAGAZIF"><span class="press-row__no" aria-hidden="true">05</span><span class="press-row__name">MAGAZIF</span><span class="press-row__desc">Apartament na Bulwarach Książęcych we Wrocławiu - jasne, harmonijne wnętrze bogate w tekstury i naturalne materiały.</span><span class="press-row__action" aria-hidden="true">Otwórz publikację</span></a></li>
+        <li><a class="press-card press-row" href="https://decoration.elle.pl/wnetrza/zamieszkali-w-nowoczesnej-stodole-tak-wyglada-dom-w-ktorym-kroluje-jasne-drewno-i-styl-japandi/" target="_blank" rel="noreferrer" aria-label="ELLE Decoration: nowoczesna stodoła w stylu japandi"><span class="press-row__no" aria-hidden="true">06</span><span class="press-row__name">ELLE Decoration</span><span class="press-row__desc">Nowoczesna stodoła w stylu japandi, w której jasne drewno i naturalne materiały tworzą spokojną przestrzeń dla rodziny.</span><span class="press-row__action" aria-hidden="true">Otwórz publikację</span></a></li>
+      </ol>
+    </section>
+
+    <section class="services section" id="oferta" aria-labelledby="servicesTitle">
+      <div class="services__aside">
+        <header class="section-head reveal">
+          <span class="section-head__no" aria-hidden="true">03</span>
+          <p class="eyebrow">Oferta</p>
+          <h2 id="servicesTitle">Kompleksowe podejście do Twojej przestrzeni.</h2>
+        </header>
+        <p class="services__summary reveal">Ponad 10 lat doświadczenia. Projekty mieszkań, domów i wnętrz komercyjnych. Indywidualne podejście. Kompleksowa dokumentacja projektowa. Wsparcie i nadzór realizacji.</p>
+        <figure class="services__image reveal"><img src="assets/hero/poster.webp" alt="Jasny salon z sofą narożną i lnianymi zasłonami — realizacja LN Wnętrza" loading="lazy" decoding="async" width="2400" height="1600"></figure>
+      </div>
+      <div class="services__list" id="servicesGrid"></div>
+    </section>
+
+    <section class="studio section" id="pracownia" aria-labelledby="studioTitle">
+      <span class="anchor-alias" id="onas" aria-hidden="true"></span>
+      <figure class="studio__figure reveal">
+        <img src="assets/NOWE ASSETY/IMG_9306.webp" alt="Paula Lipiec i Ewelina Nowacka, architektki LN Wnętrza" loading="lazy" decoding="async" width="1350" height="1800">
+      </figure>
+      <div class="studio__copy">
+        <header class="section-head reveal">
+          <span class="section-head__no" aria-hidden="true">04</span>
+          <p class="eyebrow">Pracownia LN architektura &amp; wnętrza</p>
+          <h2 id="studioTitle">Dwie architektki. Jedna wspólna wizja projektowania.</h2>
+        </header>
+        <blockquote class="studio__quote reveal"><p>Wierzymy, że najlepsze wnętrza są ponadczasowe, funkcjonalne i odzwierciedlają charakter swoich właścicieli.</p></blockquote>
+        <div class="studio__body reveal" id="aboutBody"></div>
+      </div>
+      <div class="team reveal" aria-label="Architektki">
+        <article class="team-member">
+          <img src="assets/about/paulas.webp" alt="Paula Lipiec, architektka LN Wnętrza" loading="lazy" decoding="async" width="960" height="1200">
+          <div class="team-member__copy">
+            <p class="eyebrow">Architektka</p>
+            <h3>Paula Lipiec</h3>
+            <p>Projektuje wnętrza, łącząc estetykę, funkcjonalność i indywidualne podejście do klienta. Dba o każdy etap procesu projektowego i realizacji.</p>
+          </div>
+        </article>
+        <article class="team-member">
+          <img src="assets/about/ewe.jpg" alt="Ewelina Nowacka, architektka LN Wnętrza" loading="lazy" decoding="async" width="1170" height="1536">
+          <div class="team-member__copy">
+            <p class="eyebrow">Architektka</p>
+            <h3>Ewelina Nowacka</h3>
+            <p>Specjalizuje się w projektach mieszkań i domów, dbając o spójność koncepcji oraz dopracowanie detali. Czuwa nad sprawnym przebiegiem inwestycji i współpracą z wykonawcami.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact section" id="kontakt" aria-labelledby="contactTitle">
+      <div class="contact__copy reveal">
+        <span class="section-head__no" aria-hidden="true">05</span>
+        <p class="eyebrow">Kontakt</p>
+        <h2 id="contactTitle">Opowiedz nam o swoim projekcie.</h2>
+        <p class="contact__intro">Wypełnij formularz, a wrócimy do Ciebie z propozycją dalszych kroków.</p>
+        <dl class="contact__details">
+          <div><dt>E-mail</dt><dd><a href="mailto:biuro.lnwnetrza@gmail.com">biuro.lnwnetrza@gmail.com</a></dd></div>
+          <div><dt>Telefon</dt><dd><a href="tel:+48694679695">694 679 695</a></dd></div>
+          <div><dt>Pracownia</dt><dd><a class="contact__address" href="https://www.google.com/maps/search/?api=1&query=Ksi%C4%99dza+Wincentego+Krai%C5%84skiego+16%2C+Wroc%C5%82aw" target="_blank" rel="noreferrer">ul. Kraińskiego 16, Wrocław</a></dd></div>
+        </dl>
+        <div class="contact__links">
+          <a href="https://www.instagram.com/lnwnetrza/" target="_blank" rel="noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><defs><linearGradient id="igGradContact" x1="0" x2="1" y1="1" y2="0"><stop offset="0" stop-color="#feda75"/><stop offset=".28" stop-color="#fa7e1e"/><stop offset=".55" stop-color="#d62976"/><stop offset=".78" stop-color="#962fbf"/><stop offset="1" stop-color="#4f5bd5"/></linearGradient></defs><g fill="none" stroke="url(#igGradContact)" stroke-width="1.9"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1"/></g></svg>Instagram</a>
+          <a href="https://www.facebook.com/LNwnetrza/" target="_blank" rel="noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#1877F2" d="M14.2 8.2H16V5.3c-.3 0-1.4-.1-2.6-.1-2.6 0-4.4 1.6-4.4 4.6v2.6H6.2v3.2H9V23h3.4v-7.4h2.8l.5-3.2h-3.3V10c0-.9.3-1.8 1.8-1.8Z"/></svg>Facebook</a>
+        </div>
+        <a class="contact__map" href="https://www.google.com/maps/search/?api=1&query=Ksi%C4%99dza+Wincentego+Krai%C5%84skiego+16%2C+Wroc%C5%82aw" target="_blank" rel="noreferrer" aria-label="Otwórz lokalizację w Google Maps">
+          <img src="assets/contact/map.webp" alt="Mapa lokalizacji LN Wnętrza, Księdza Wincentego Kraińskiego 16, Wrocław" loading="lazy" decoding="async" width="1099" height="705">
+        </a>
+      </div>
+      <form class="contact__form reveal" id="contactForm" action="#" data-test-env="form-disabled" method="post">
+        <label>Imię i nazwisko<input name="name" autocomplete="name" required></label>
+        <label>E-mail<input name="email" type="email" autocomplete="email" required></label>
+        <label>Telefon<input name="phone" autocomplete="tel"></label>
+        <label>Miasto<input name="city" autocomplete="address-level2"></label>
+         <label>Typ przestrzeni<select name="type"><option>Mieszkanie</option><option>Dom</option><option>Apartament</option><option>Wnętrze usługowe</option><option>Inne</option></select></label>
+        <details class="checkbox-dropdown">
+          <summary>
+            <span class="checkbox-dropdown__label">Zakres współpracy</span>
+            <span class="checkbox-dropdown__value">Wybierz zakres współpracy</span>
+          </summary>
+          <div class="checkbox-dropdown__panel">
+            <label class="checkbox-row">
+              <input type="checkbox" name="scope[]" value="Kompleksowy projekt wnętrz">
+              <span>Kompleksowy projekt wnętrz</span>
+            </label>
+            <label class="checkbox-row">
+              <input type="checkbox" name="scope[]" value="Konsultacje projektowe">
+              <span>Konsultacje projektowe</span>
+            </label>
+            <label class="checkbox-row">
+              <input type="checkbox" name="scope[]" value="Inwentaryzacja">
+              <span>Inwentaryzacja</span>
+            </label>
+            <label class="checkbox-row">
+              <input type="checkbox" name="scope[]" value="Nadzór nad realizacją">
+              <span>Nadzór nad realizacją</span>
+            </label>
+            <label class="checkbox-row">
+              <input type="checkbox" name="scope[]" value="Home staging">
+              <span>Home staging</span>
+            </label>
+          </div>
+        </details>
+        <label class="full">Opisz krótko swój projekt<textarea name="message" rows="5" required></textarea></label>
+        <p class="privacy-note full">
+          Administratorem danych jest LN Architektura &amp; Wnętrza. Dane z formularza przetwarzamy w celu odpowiedzi na przesłane zapytanie.
+        </p>
+        <label class="checkbox-row checkbox-consent full">
+          <input type="checkbox" name="privacy" value="accepted" required>
+          <span>Zapoznałem/am się z informacją o przetwarzaniu danych osobowych. Dane podane w formularzu zostaną wykorzystane wyłącznie w celu obsługi zapytania.</span>
+        </label>
+        <label class="hp-field" aria-hidden="true">
+          Nie wypełniaj tego pola
+          <input type="text" name="website" tabindex="-1" autocomplete="off">
+        </label>
+        <button class="button button--primary full" type="submit">Wyślij zapytanie o projekt</button>
+        <p class="form-note" id="formNote" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__brand">
+      <img src="assets/NOWE ASSETY/transparent-logo.png" alt="LN Architektura i Wnętrza" width="320" height="320" loading="lazy">
+      <p>Pracownia architektury wnętrz z Wrocławia. Projekty mieszkań, domów, apartamentów i wnętrz usługowych.</p>
+    </div>
+    <nav class="site-footer__col" aria-label="Nawigacja w stopce">
+      <p class="eyebrow">Strona</p>
+      <a href="#realizacje">Realizacje</a>
+      <a href="#publikacje">Publikacje</a>
+      <a href="#oferta">Oferta</a>
+      <a href="#pracownia">Pracownia</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <div class="site-footer__col">
+      <p class="eyebrow">Kontakt</p>
+      <a href="mailto:biuro.lnwnetrza@gmail.com">biuro.lnwnetrza@gmail.com</a>
+      <a href="tel:+48694679695">694 679 695</a>
+      <a href="https://www.google.com/maps/search/?api=1&query=Ksi%C4%99dza+Wincentego+Krai%C5%84skiego+16%2C+Wroc%C5%82aw" target="_blank" rel="noreferrer">ul. Kraińskiego 16, Wrocław</a>
+    </div>
+    <div class="site-footer__col">
+      <p class="eyebrow">Obserwuj</p>
+      <a href="https://www.instagram.com/lnwnetrza/" target="_blank" rel="noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><defs><linearGradient id="igGradFooter" x1="0" x2="1" y1="1" y2="0"><stop offset="0" stop-color="#feda75"/><stop offset=".28" stop-color="#fa7e1e"/><stop offset=".55" stop-color="#d62976"/><stop offset=".78" stop-color="#962fbf"/><stop offset="1" stop-color="#4f5bd5"/></linearGradient></defs><g fill="none" stroke="url(#igGradFooter)" stroke-width="1.9"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1"/></g></svg>Instagram</a>
+      <a href="https://www.facebook.com/LNwnetrza/" target="_blank" rel="noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#1877F2" d="M14.2 8.2H16V5.3c-.3 0-1.4-.1-2.6-.1-2.6 0-4.4 1.6-4.4 4.6v2.6H6.2v3.2H9V23h3.4v-7.4h2.8l.5-3.2h-3.3V10c0-.9.3-1.8 1.8-1.8Z"/></svg>Facebook</a>
+    </div>
+    <div class="site-footer__bottom">
+      <p>© 2026 LN Architektura &amp; Wnętrza</p>
+      <a href="#start">Do góry</a>
+    </div>
+  </footer>
+
+  <div class="project-modal" id="projectModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="modalTitle">
+    <div class="project-modal__backdrop" data-close></div>
+    <article class="project-modal__panel">
+      <button class="project-modal__close" type="button" data-close aria-label="Zamknij galerię">×</button>
+      <div class="project-modal__header">
+        <p class="eyebrow" id="modalMeta"></p>
+        <h2 id="modalTitle"></h2>
+        <p id="modalDesc"></p>
+        <a class="project-modal__cta" href="#kontakt" data-analytics-cta="gallery">Porozmawiajmy o Twoim wnętrzu</a>
+      </div>
+      <div class="gallery">
+        <button class="gallery__arrow gallery__arrow--prev" type="button" id="galleryPrev" aria-label="Poprzednie zdjęcie">‹</button>
+        <img id="galleryImage" src="" alt="Zdjęcie realizacji" />
+        <button class="gallery__arrow gallery__arrow--next" type="button" id="galleryNext" aria-label="Następne zdjęcie">›</button>
+      </div>
+      <div class="gallery__thumbs" id="galleryThumbs"></div>
+    </article>
+  </div>
+
+  <a class="mobile-cta" href="#kontakt" data-analytics-cta="mobile_sticky">Umów konsultację</a>
+
+  <section class="cookie-consent" id="cookieConsent" aria-label="Ustawienia analityki" hidden>
+    <p>Używamy Google Analytics do pomiaru ruchu na stronie.</p>
+    <div class="cookie-consent__actions">
+      <button class="cookie-consent__button cookie-consent__button--accept" id="cookieAccept" type="button">Akceptuję</button>
+      <button class="cookie-consent__button" id="cookieReject" type="button">Odrzucam</button>
+    </div>
+  </section>
+
+  <script src="scripts/data.js?v=3" defer></script>
+  <script src="scripts/main.js?v=22" defer></script>
+  <script src="test-env/test-mode.js" defer></script>
+</body>
+</html>
