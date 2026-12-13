@@ -3,6 +3,14 @@ const $ = (s, root = document) => root.querySelector(s);
 const $$ = (s, root = document) => [...root.querySelectorAll(s)];
 // Zdarzenia dla analityki: main.js nie zależy od GA4 – analytics.js wysyła je tylko po zgodzie i tylko z listy dozwolonych.
 const track = (name, params = {}) => document.dispatchEvent(new CustomEvent('ln:track', { detail:{ name, params } }));
+// Podstrony (Release 1.3): ścieżka do katalogu głównego strony ('' na stronie głównej, '../../' na stronie realizacji).
+const ROOT = document.body.dataset.root || '';
+const projectPath = project => project.page || project.slug;
+const projectUrl = project => `${ROOT}realizacje/${projectPath(project)}/`;
+// Ścieżki zdjęć z data.js są względem katalogu głównego — na podstronach z prefiksem ROOT.
+const asset = src => `${ROOT}${src}`;
+const HTML_ESCAPES = { '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' };
+const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, ch => HTML_ESCAPES[ch]);
 
 function setScrollProgress(){
   const max = document.documentElement.scrollHeight - window.innerHeight;
@@ -80,7 +88,7 @@ function projectItem(project, number, variant){
   return `
     <article class="work-item work-item--${variant} reveal" id="realizacja-${project.slug}" data-slug="${project.slug}">
       <button class="work-item__open project-card" type="button" data-project="${project.slug}" aria-label="Zobacz realizację ${project.title}">
-        <img src="${project.cover}" alt="${projectImageAlt(project)}" loading="lazy" decoding="async">
+        <img src="${asset(project.cover)}" alt="${projectImageAlt(project)}" loading="lazy" decoding="async">
         <span class="work-item__hint" aria-hidden="true">Zobacz realizację</span>
       </button>
       <div class="work-item__caption">
@@ -88,6 +96,7 @@ function projectItem(project, number, variant){
         <h3>${project.title}</h3>
         <p class="work-item__meta">${projectMeta(project)}</p>
         ${description}
+        <a class="work-item__more" href="${projectUrl(project)}" data-details="${project.slug}" aria-label="Szczegóły realizacji ${project.title}">Szczegóły</a>
       </div>
     </article>`;
 }
@@ -264,9 +273,15 @@ function openProject(slug, startIndex = 0){
   $('#modalTitle').textContent = project.title;
   $('#modalMeta').innerHTML = projectMeta(project);
   $('#modalDesc').textContent = project.description || '';
+  // Link do strony realizacji (ukryty, gdy galeria jest otwarta na tej stronie).
+  const pageLink = $('#modalPage');
+  if(pageLink){
+    pageLink.href = projectUrl(project);
+    pageLink.hidden = $('[data-project-page]')?.dataset.projectPage === project.slug;
+  }
   const thumbs = $('#galleryThumbs');
   thumbs.innerHTML = project.images.map((src, i) => `
-    <button type="button" data-index="${i}" aria-label="Pokaż zdjęcie ${i + 1}"><img src="${galleryThumbSrc(src)}" data-full="${src}" alt="" loading="lazy" decoding="async"></button>
+    <button type="button" data-index="${i}" aria-label="Pokaż zdjęcie ${i + 1}"><img src="${asset(galleryThumbSrc(src))}" data-full="${asset(src)}" alt="" loading="lazy" decoding="async"></button>
   `).join('');
   $$('#galleryThumbs img').forEach(thumb => thumb.addEventListener('error', () => { if(thumb.src !== thumb.dataset.full) thumb.src = thumb.dataset.full; }, { once:true }));
   $$('#galleryThumbs button').forEach(btn => btn.addEventListener('click', () => showImage(Number(btn.dataset.index))));
@@ -288,7 +303,7 @@ function preloadGalleryImage(index){
   if(images.length < 2) return;
   const next = new Image();
   next.decoding = 'async';
-  next.src = images[(index + images.length) % images.length];
+  next.src = asset(images[(index + images.length) % images.length]);
 }
 
 function galleryImageAlt(index, total){
@@ -304,7 +319,7 @@ function showImage(index){
   const img = $('#galleryImage');
   if(!img.src || img.src.endsWith('/')){
     currentIndex = nextIndex;
-    img.src = images[currentIndex];
+    img.src = asset(images[currentIndex]);
     img.alt = galleryImageAlt(currentIndex, images.length);
   } else {
     img.classList.remove('is-animating-next','is-animating-prev');
@@ -312,7 +327,7 @@ function showImage(index){
     img.classList.add(direction === 'next' ? 'is-animating-next' : 'is-animating-prev');
     setTimeout(() => {
       currentIndex = nextIndex;
-      img.src = images[currentIndex];
+      img.src = asset(images[currentIndex]);
       img.alt = galleryImageAlt(currentIndex, images.length);
     }, 110);
     setTimeout(() => {
@@ -358,9 +373,47 @@ $('.gallery')?.addEventListener('touchend', e => {
   if(Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.3) showImage(currentIndex + (dx < 0 ? 1 : -1));
 }, { passive:true });
 
+// Strony realizacji: zdjęcia i przycisk „Otwórz galerię” otwierają tę samą galerię od wybranego zdjęcia.
+document.addEventListener('click', event => {
+  const opener = event.target.closest('[data-gallery]');
+  if(opener){ openProject(opener.dataset.gallery, Number(opener.dataset.index) || 0); return; }
+  // Przejście do strony realizacji (z karty portfolio) — zainteresowanie realizacją, bez danych osobowych.
+  const details = event.target.closest('[data-details]');
+  if(details){
+    const project = (site.projects || []).find(p => p.slug === details.dataset.details);
+    if(project) track('select_content', { content_type:'project', content_id:project.slug, content_name:project.title, interaction:'details' });
+  }
+});
+
+// Opinie klientów: wyłącznie wpisy zatwierdzone (approved: true) z data.js; bez nich sekcja pozostaje ukryta.
+function renderTestimonials(){
+  const section = $('#opinie');
+  const list = $('#testimonialsList');
+  const items = (site.testimonials || []).filter(item => item && item.approved === true && item.quote && item.author);
+  if(!section || !list || !items.length) return;
+  list.innerHTML = items.map(item => {
+    const project = (site.projects || []).find(p => p.slug === item.project);
+    return `<li class="testimonial">
+      <blockquote><p>${escapeHtml(item.quote)}</p></blockquote>
+      <p class="testimonial__author">${escapeHtml(item.author)}${item.context ? `<span>${escapeHtml(item.context)}</span>` : ''}</p>
+      ${project ? `<a class="testimonial__project" href="${projectUrl(project)}">${escapeHtml(project.title)}</a>` : ''}
+    </li>`;
+  }).join('');
+  section.hidden = false;
+  $$('.reveal', section).forEach(el => observer.observe(el));
+}
+
+// Pytania i odpowiedzi: pierwsze rozwinięcie pytania = zainteresowanie tematem (raz na pytanie).
+$$('.faq-item').forEach((item, index) => item.addEventListener('toggle', () => {
+  if(!item.open || item.dataset.tracked) return;
+  item.dataset.tracked = '1';
+  track('select_content', { content_type:'faq', content_id:`faq_${index + 1}`, content_name:item.querySelector('summary')?.textContent.trim() || '' });
+}));
+
 renderProjects();
 renderServices();
 renderAbout();
+renderTestimonials();
 
 const formNote = $('#formNote');
 const formStatus = new URLSearchParams(window.location.search).get('form');

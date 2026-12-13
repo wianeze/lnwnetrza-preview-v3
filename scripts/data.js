@@ -11,6 +11,8 @@ window.LN_SITE = {
       "location": "Wrocław",
       "year": "2026",
       "area": "70 m²",
+      "type": "Apartament na wynajem",
+      "style": "Modern Classic",
       "cover": "assets/projects/bernardynska/cover.webp",
       "description": "Apartament na wynajem w samym sercu Wrocławia, zaprojektowany w stylu Modern Classic.",
       "images": [
@@ -29,6 +31,9 @@ window.LN_SITE = {
       "location": "Dobroszyce",
       "year": "2026",
       "area": "148 m²",
+      "type": "Dom",
+      "style": "Japandi",
+      "press": ["elle-2026"],
       "cover": "assets/projects/nowoczesna-stodola/cover.webp",
       "description": "Salon w domu typu „nowoczesna stodoła”. Minimalistyczne wnętrze w stylu japandi, oparte na naturalnym drewnie, spokojnej kolorystyce i prostych formach.",
       "images": [
@@ -46,6 +51,7 @@ window.LN_SITE = {
       "location": "Wrocław",
       "year": "2024",
       "area": "118 m²",
+      "type": "Apartament",
       "cover": "assets/projects/ksiecia-witolda/cover.webp",
       "description": "Apartament o ciepłej, szlachetnej estetyce, zaprojektowany z dbałością o światło, materiały i detal.",
       "images": [
@@ -77,6 +83,7 @@ window.LN_SITE = {
       "location": "Wrocław",
       "year": "2021",
       "area": "50 m²",
+      "type": "Mieszkanie",
       "cover": "assets/projects/apartament-kurkowa/cover.webp",
       "description": "Projekt mieszkania z naciskiem na ergonomię, spójność stylistyczną i dopracowaną zabudowę.",
       "images": [
@@ -94,6 +101,7 @@ window.LN_SITE = {
       "location": "Wrocław",
       "year": "2023",
       "area": "52 m²",
+      "type": "Dom",
       "cover": "assets/projects/jodlowa-1/cover.webp",
       "description": "Wnętrze domu, w którym charakter materiałów i rozwiązania funkcjonalne tworzą spójną, codzienną przestrzeń.",
       "images": [
@@ -111,6 +119,7 @@ window.LN_SITE = {
       "location": "Wrocław",
       "year": "2023",
       "area": "70 m²",
+      "type": "Dom",
       "cover": "assets/projects/jodlowa-2/cover.webp",
       "description": "Kompleksowy projekt domu z jasną bazą, naturalnym drewnem i starannie poprowadzonym procesem realizacji.",
       "images": [
@@ -128,6 +137,7 @@ window.LN_SITE = {
       "location": "Międzyzdroje",
       "year": "2022",
       "area": "45 m²",
+      "type": "Apartament wakacyjny",
       "cover": "assets/projects/miedzyzdroje-1/cover.webp",
       "description": "Apartament wakacyjny zaprojektowany z myślą o komforcie, trwałości i przyjemnym rytmie odpoczynku.",
       "images": [
@@ -143,6 +153,7 @@ window.LN_SITE = {
       "location": "Międzyzdroje",
       "year": "2023",
       "area": "74 m²",
+      "type": "Apartament",
       "cover": "assets/projects/miedzyzdroje-2/cover.webp",
       "description": "Jasne wnętrze apartamentowe łączące przytulność, funkcjonalność i spójny standard inwestycyjny.",
       "images": [
@@ -160,6 +171,7 @@ window.LN_SITE = {
       "location": "Wrocław",
       "year": "2024",
       "area": "82 m²",
+      "type": "Mieszkanie",
       "cover": "assets/projects/popowice-22/cover.webp",
       "description": "Mieszkanie z ciepłą paletą materiałów, przemyślaną zabudową i rozwiązaniami dopasowanymi do codziennego użytkowania.",
       "images": [
@@ -177,6 +189,7 @@ window.LN_SITE = {
       "location": "Wrocław",
       "year": "2023",
       "area": "72 m²",
+      "page": "projekt-prywatny",
       "cover": "assets/projects/p-jakub/cover.webp",
       "description": "Kameralne wnętrze mieszkalne, w którym priorytetem była funkcjonalność i wyważony, ponadczasowy charakter.",
       "images": [
@@ -189,6 +202,19 @@ window.LN_SITE = {
       ]
     }
   ],
+  // Publikacje (te same adresy co w sekcji Publikacje w index.html — walidator sprawdza zgodność).
+  // Powiązanie z realizacją (pole "press" w realizacji) wyłącznie, gdy jest potwierdzone.
+  "press": [
+    {"id": "porcelanosa", "name": "Porcelanosa", "url": "https://projects.porcelanosagrupo.com/project/1245?fbclid=PAdGRleASbkkNleHRuA2FlbQIxMQABp-mLE3p8IcEJlyNBnCl5EpFV6b5J4ShSJaRGJNg3xu3IIo6lfBKjd2wEflia_aem_XB11ZqL_hcdL3sZpLQIS3Q#projectdata", "desc": "Realizacja LN pokazana w kontekście materiałów Porcelanosa i eleganckich, ponadczasowych rozwiązań wykończeniowych."},
+    {"id": "elle-2025", "name": "ELLE Decoration", "url": "https://decoration.elle.pl/wnetrza/jasne-wnetrza-miekkie-tkaniny-i-organiczne-inspiracje-to-mieszkanie-udowadnia-ze-bez-nigdy-sie-nie-nudzi/", "desc": "Publikacja apartamentu, który pokazuje, że beżowe wnętrze może być pełne głębi, miękkości i charakteru."},
+    {"id": "wnetrza-domow", "name": "Wnętrza Domów", "url": "https://publuu.com/flip-book/53288/2255226/page/18", "desc": "„Harmonia faktur i materiałów w ponadczasowym wydaniu” - projekt LN zaprezentowany w magazynie wnętrzarskim."},
+    {"id": "mag-stylowi", "name": "MAG Stylowi.pl", "url": "https://stylowi.pl/mag/jak-okap-kuchenny-potrafi-odmienic-wnetrze/", "desc": "Realizacja kuchni LN pokazana jako przykład wnętrza, w którym funkcjonalny detal staje się częścią eleganckiej kompozycji."},
+    {"id": "magazif", "name": "MAGAZIF", "url": "https://magazif.com/projekty-wnetrz/wnetrza-mieszkalne/projekty-apartamentow/apartament-na-bulwarach-ksiazecych-od-ln-architektura-i-wnetrza/", "desc": "Apartament na Bulwarach Książęcych we Wrocławiu - jasne, harmonijne wnętrze bogate w tekstury i naturalne materiały."},
+    {"id": "elle-2026", "name": "ELLE Decoration", "url": "https://decoration.elle.pl/wnetrza/zamieszkali-w-nowoczesnej-stodole-tak-wyglada-dom-w-ktorym-kroluje-jasne-drewno-i-styl-japandi/", "desc": "Nowoczesna stodoła w stylu japandi, w której jasne drewno i naturalne materiały tworzą spokojną przestrzeń dla rodziny."}
+  ],
+  // Opinie klientów: wyłącznie za zgodą autora (approved: true). Pusta lista = sekcja Opinie niewidoczna.
+  // Kształt: { "quote": "…", "author": "Imię", "context": "Mieszkanie, Wrocław", "project": "<slug>", "approved": true }
+  "testimonials": [],
   "services": [
     [
       "I",
