@@ -13,6 +13,7 @@ window.LN_SITE = {
       "area": "70 m²",
       "type": "Apartament na wynajem",
       "style": "Modern Classic",
+      "press": ["elle-bernardynska"],
       "cover": "assets/projects/bernardynska/cover.webp",
       "description": "Apartament na wynajem w samym sercu Wrocławia, zaprojektowany w stylu Modern Classic.",
       "images": [
@@ -70,7 +71,7 @@ window.LN_SITE = {
       "year": "2020",
       "area": "78 m²",
       "cover": "assets/projects/apartament-bulwary/cover.webp",
-      "description": "Elegancka przestrzeń mieszkalna oparta na funkcjonalnym układzie, naturalnych materiałach i spokojnej kolorystyce.",
+      "description": "Elegancka przestrzeń mieszkalna oparta na funkcjonalnym układzie, naturalnych materiałach i kontrastującej kolorystyce wnętrz.",
       "images": [
         "assets/projects/apartament-bulwary/cover.webp",
         "assets/projects/apartament-bulwary/02.webp",
@@ -101,9 +102,9 @@ window.LN_SITE = {
       "location": "Wrocław",
       "year": "2023",
       "area": "52 m²",
-      "type": "Dom",
+      "type": "Mieszkanie",
       "cover": "assets/projects/jodlowa-1/cover.webp",
-      "description": "Wnętrze domu, w którym charakter materiałów i rozwiązania funkcjonalne tworzą spójną, codzienną przestrzeń.",
+      "description": "Wnętrze niewielkiego mieszkania, w którym charakter materiałów, kolory i rozwiązania funkcjonalne tworzą spójną, codzienną przestrzeń.",
       "images": [
         "assets/projects/jodlowa-1/cover.webp",
         "assets/projects/jodlowa-1/02.webp",
@@ -119,9 +120,9 @@ window.LN_SITE = {
       "location": "Wrocław",
       "year": "2023",
       "area": "70 m²",
-      "type": "Dom",
+      "type": "Mieszkanie na wynajem",
       "cover": "assets/projects/jodlowa-2/cover.webp",
-      "description": "Kompleksowy projekt domu z jasną bazą, naturalnym drewnem i starannie poprowadzonym procesem realizacji.",
+      "description": "Kompleksowy projekt trzypoziomowego mieszkania na wynajem blisko Wrocławskiego Rynku z jasną bazą, naturalnym drewnem i starannie przeprowadzonym procesem realizacji.",
       "images": [
         "assets/projects/jodlowa-2/cover.webp",
         "assets/projects/jodlowa-2/02.webp",
@@ -205,6 +206,7 @@ window.LN_SITE = {
   // Publikacje (te same adresy co w sekcji Publikacje w index.html — walidator sprawdza zgodność).
   // Powiązanie z realizacją (pole "press" w realizacji) wyłącznie, gdy jest potwierdzone.
   "press": [
+    {"id": "elle-bernardynska", "name": "ELLE Decoration", "url": "https://decoration.elle.pl/wnetrza/ten-styl-nigdy-nie-wyjdzie-z-mody-modern-classic-z-paryskim-sznytem-we-wroclawskim-mieszkaniu/", "desc": "Ten styl nigdy nie wyjdzie z mody! Modern classic z paryskim sznytem we wrocławskim mieszkaniu"},
     {"id": "porcelanosa", "name": "Porcelanosa", "url": "https://projects.porcelanosagrupo.com/project/1245?fbclid=PAdGRleASbkkNleHRuA2FlbQIxMQABp-mLE3p8IcEJlyNBnCl5EpFV6b5J4ShSJaRGJNg3xu3IIo6lfBKjd2wEflia_aem_XB11ZqL_hcdL3sZpLQIS3Q#projectdata", "desc": "Realizacja LN pokazana w kontekście materiałów Porcelanosa i eleganckich, ponadczasowych rozwiązań wykończeniowych."},
     {"id": "elle-2025", "name": "ELLE Decoration", "url": "https://decoration.elle.pl/wnetrza/jasne-wnetrza-miekkie-tkaniny-i-organiczne-inspiracje-to-mieszkanie-udowadnia-ze-bez-nigdy-sie-nie-nudzi/", "desc": "Publikacja apartamentu, który pokazuje, że beżowe wnętrze może być pełne głębi, miękkości i charakteru."},
     {"id": "wnetrza-domow", "name": "Wnętrza Domów", "url": "https://publuu.com/flip-book/53288/2255226/page/18", "desc": "„Harmonia faktur i materiałów w ponadczasowym wydaniu” - projekt LN zaprezentowany w magazynie wnętrzarskim."},

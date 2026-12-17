@@ -481,8 +481,11 @@ if (formNote && formStatus) {
   let index = H.index, front = 0, busy = false, inView = true, timer = null, prepTimer = null;
   let paused = reduceMotion.matches;
 
+  const openEl = $('#heroProject .hero__projectOpen');
   const label = manual => {
     nameEl.textContent = H.slides[index].t;
+    // Slajd bez przypisanej realizacji (oryginalne zdjęcie hero): przycisk prowadzi do listy realizacji.
+    if(openEl) openEl.textContent = H.slides[index].s ? ' — otwórz galerię' : ' — przejdź do listy realizacji';
     countEl.textContent = `${pad(index + 1)} / ${pad(total)}`;
     countEl.setAttribute('aria-live', manual ? 'polite' : 'off');
   };
@@ -535,6 +538,7 @@ if (formNote && formStatus) {
   toggle?.addEventListener('click', () => setPaused(!paused));
   $('#heroProject')?.addEventListener('click', () => {
     const slide = H.slides[index];
+    if(!slide.s){ window.location.href = `${ROOT}realizacje/`; return; }
     const project = (site.projects || []).find(p => p.slug === slide.s);
     openProject(slide.s, project ? Math.max(0, project.images.indexOf(slide.i)) : 0);
   });
