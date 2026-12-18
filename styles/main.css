@@ -78,7 +78,7 @@ ol,ul{margin:0;padding:0;list-style:none}
 /* =============================================================================
    Nagłówek i menu
    ============================================================================= */
-.site-header{position:fixed;inset:0 0 auto;z-index:200;height:var(--header);display:flex;align-items:center;gap:16px;padding:0 var(--gutter);border-bottom:1px solid transparent;transition:background .4s var(--ease),border-color .4s var(--ease)}
+.site-header{position:fixed;inset:0 0 auto;z-index:200;height:var(--header);display:flex;align-items:center;gap:16px;padding:0 var(--gutter);border-bottom:1px solid transparent;background:linear-gradient(180deg,rgba(7,9,9,.62),rgba(7,9,9,0));transition:background .4s var(--ease),border-color .4s var(--ease)}
 .site-header.is-scrolled{background:rgba(16,15,14,.9);border-bottom-color:var(--line);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
 .site-header__logo{flex:0 0 auto;display:flex;align-items:center;min-height:44px}
 .site-header__logo img{width:42px;height:42px}
@@ -191,7 +191,7 @@ body.nav-open .site-header__menuIcon::after{content:"";position:absolute;left:0;
   .hero__text{flex:1 1 auto;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto minmax(150px,1fr) auto auto auto auto;padding:10px 14px 12px;text-align:center}
   .hero__text > *{grid-column:1}
   /* Jak w R1.1: delikatny gradient tylko pod paskiem nawigacji; czytelność napisów wyłącznie z cieni na literach (text-shadow), bez teł */
-  .hero::before{content:"";position:absolute;inset:0 0 auto;z-index:-1;height:calc(var(--header) + 330px);pointer-events:none;background:linear-gradient(180deg,rgba(11,10,9,.9) 0,rgba(11,10,9,.66) calc(var(--header) + 20px),rgba(11,10,9,.64) calc(var(--header) + 200px),rgba(11,10,9,.3) calc(var(--header) + 270px),rgba(11,10,9,0) 100%)}
+  .hero::before{content:"";position:absolute;inset:0 0 auto;z-index:-1;height:calc(var(--header) + 310px);pointer-events:none;background:linear-gradient(180deg,rgba(11,10,9,.55) 0,rgba(11,10,9,.68) var(--header),rgba(11,10,9,.68) calc(var(--header) + 40px),rgba(11,10,9,.46) calc(var(--header) + 90px),rgba(11,10,9,.5) calc(var(--header) + 200px),rgba(11,10,9,.2) calc(var(--header) + 255px),rgba(11,10,9,0) 100%)}
   .hero__eyebrow,.hero__title,.hero__lead,.hero__facts,.hero__contact,.hero__show,.hero__project,.hero__actions .btn-link{text-shadow:0 2px 11px rgba(0,0,0,.98),0 5px 40px rgba(0,0,0,.99)}
   .hero__eyebrow::before,.hero__eyebrow::after,.hero__title::before,.hero__lead::before,.hero__contact a + a::before{filter:drop-shadow(0 2px 7px rgba(0,0,0,.98)) drop-shadow(0 0 2px rgba(0,0,0,.95))}
   .hero__eyebrow{grid-row:1;display:flex;align-items:center;justify-content:center;gap:clamp(8px,2.5vw,14px);font-size:clamp(10px,3.1vw,12px);letter-spacing:.2em;white-space:nowrap}
@@ -209,7 +209,7 @@ body.nav-open .site-header__menuIcon::after{content:"";position:absolute;left:0;
   .hero__lead::before{content:"";display:block;width:clamp(90px,34vw,160px);height:1px;margin:0 auto 10px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.56),transparent)}
   .hero__facts{grid-row:5;margin-top:0;border-top-color:transparent;text-align:center}
   /* Dolna część hero: miękkie przyciemnienie pod faktami, CTA, kontaktem i paskiem; górna krawędź płynnie zanika w zdjęciu (bez twardej granicy) */
-  .hero__text::before{content:"";grid-column:1;grid-row:5 / -1;margin:-56px -14px -12px;background:linear-gradient(180deg,rgba(11,10,9,0) 0,rgba(11,10,9,.36) 36px,rgba(11,10,9,.72) 70px,rgba(11,10,9,.72) 150px,rgba(11,10,9,.56) 58%,rgba(11,10,9,.68) 80%,rgba(11,10,9,.8) 100%);pointer-events:none}
+  .hero__text::before{content:"";grid-column:1;grid-row:5 / -1;margin:-56px -14px -12px;background:linear-gradient(180deg,rgba(11,10,9,0) 0,rgba(11,10,9,.3) 36px,rgba(11,10,9,.6) 70px,rgba(11,10,9,.6) 150px,rgba(11,10,9,.46) 58%,rgba(11,10,9,.6) 80%,rgba(11,10,9,.76) 100%);pointer-events:none}
   /* Kolejność na telefonie: Wrocław · 10+ · Od A do Z (HTML bez zmian); separatory wg kolejności wizualnej */
   .hero__facts div,.hero__facts div + div{padding:12px 6px 0;border-left:0}
   .hero__facts div:nth-child(2){order:-1}
@@ -625,7 +625,7 @@ body.service-preview-open{overflow:hidden;padding-right:var(--scrollbar-compensa
   .hero{min-height:clamp(560px,86svh,1060px);align-items:end}
   .hero__media{inset:0;height:auto}
   .hero__media::before,.hero__media::after{width:44px;height:44px}
-  .hero::after{background:linear-gradient(180deg,rgba(11,10,9,.72) 0,rgba(11,10,9,.42) calc(var(--header) + 10px),rgba(11,10,9,.22) calc(var(--header) + 130px),rgba(11,10,9,0) calc(var(--header) + 240px)),radial-gradient(ellipse 88% 88% at 50% 60%,rgba(11,10,9,.8) 0,rgba(11,10,9,.66) 46%,rgba(11,10,9,.28) 78%,rgba(11,10,9,0) 100%),linear-gradient(0deg,rgba(11,10,9,.62) 0,rgba(11,10,9,0) 14%)}
+  .hero::after{background:linear-gradient(180deg,rgba(11,10,9,.46) 0,rgba(11,10,9,.24) calc(var(--header) + 10px),rgba(11,10,9,0) calc(var(--header) + 160px)),radial-gradient(ellipse calc(var(--hero-col) * .86) 470px at 50% calc(100% - 300px),rgba(11,10,9,.8) 0,rgba(11,10,9,.74) 66%,rgba(11,10,9,.32) 90%,rgba(11,10,9,0) 100%),linear-gradient(0deg,rgba(11,10,9,.6) 0,rgba(11,10,9,0) 18%)}
   .hero__text{display:flex;flex-direction:column;align-items:center;width:min(100%,calc(var(--hero-col) + 2 * var(--gutter)));margin-inline:auto;padding:0 var(--gutter) clamp(24px,3.6svh,40px);text-align:center}
   .hero__eyebrow,.hero__title,.hero__lead,.hero__facts,.hero__contact,.hero__show,.hero__project,.hero__actions .btn-link{text-shadow:0 3px 18px rgba(0,0,0,.82),0 1px 3px rgba(0,0,0,.95)}
   .hero__eyebrow{order:1;display:flex;align-items:center;justify-content:center;width:100%;letter-spacing:.22em;white-space:nowrap}
@@ -778,7 +778,7 @@ body.service-preview-open{overflow:hidden;padding-right:var(--scrollbar-compensa
   .hero__slide{object-position:var(--pos-d,50% 50%)}
   .hero__media::before{top:calc(var(--header) + 24px);left:auto;right:max(var(--gutter),calc(var(--pad-x) - max(0px,(100vw - var(--hero-max)) / 2)));border-left:0;border-right:1px solid var(--brass);width:56px;height:56px}
   .hero__media::after{display:none}
-  .hero::after{background:linear-gradient(180deg,rgba(11,10,9,.72) 0,rgba(11,10,9,.36) calc(var(--header) + 10px),rgba(11,10,9,0) calc(var(--header) + 150px)),radial-gradient(ellipse calc(var(--hero-col) * .95) 90% at calc(var(--pad-x) + var(--hero-col) / 2) 52%,rgba(11,10,9,.82) 0,rgba(11,10,9,.66) 46%,rgba(11,10,9,.28) 78%,rgba(11,10,9,0) 100%),radial-gradient(ellipse calc(clamp(340px,22vw,520px) * .95) clamp(150px,22svh,300px) at calc(100% - var(--pad-x) - clamp(340px,22vw,520px) / 2) calc(100% - clamp(40px,7svh,104px) - 22px),rgba(11,10,9,.86) 0,rgba(11,10,9,.7) 46%,rgba(11,10,9,.24) 78%,rgba(11,10,9,0) 100%)}
+  .hero::after{background:linear-gradient(180deg,rgba(11,10,9,.3) 0,rgba(11,10,9,.12) calc(var(--header) + 10px),rgba(11,10,9,0) calc(var(--header) + 120px)),radial-gradient(ellipse calc(var(--hero-col) * .95) 94% at calc(var(--pad-x) + var(--hero-col) / 2) 49%,rgba(11,10,9,.78) 0,rgba(11,10,9,.68) 50%,rgba(11,10,9,.26) 80%,rgba(11,10,9,0) 100%),radial-gradient(ellipse calc(clamp(340px,22vw,520px) * .95) clamp(150px,22svh,300px) at calc(100% - var(--pad-x) - clamp(340px,22vw,520px) / 2) calc(100% - clamp(40px,7svh,104px) - 22px),rgba(11,10,9,.86) 0,rgba(11,10,9,.72) 46%,rgba(11,10,9,.24) 78%,rgba(11,10,9,0) 100%)}
   .hero__text{position:static;width:calc(var(--pad-x) + var(--hero-col));max-width:100%;margin:0;padding:0 0 clamp(40px,7svh,104px) var(--pad-x)}
   .hero__show{position:absolute;z-index:1;right:var(--pad-x);bottom:clamp(40px,7svh,104px);width:clamp(340px,22vw,520px);margin:0}
   .hero__projectName{font-size:clamp(19px,.5vw + 12px,26px)}
@@ -837,6 +837,7 @@ body.service-preview-open{overflow:hidden;padding-right:var(--scrollbar-compensa
    rozmiarach dopiero od ok. 1400 px; poniżej kompaktowe menu z telefonem i e-mailem (bez zmniejszania logo i tekstów)
    ============================================================================= */
 @media (min-width:1440px){
+  .site-header:not(.site-header--solid):not(.is-scrolled){background:linear-gradient(180deg,rgba(7,9,9,.3),rgba(7,9,9,0))}
   .site-header__wordmark{flex:0 0 auto}
   .site-nav{position:static;z-index:auto;flex:1;display:flex;flex-direction:row;justify-content:center;overflow:visible;padding:0;background:none;opacity:1;visibility:visible}
   .site-nav__list{display:flex;gap:clamp(18px,1.5vw,44px)}
