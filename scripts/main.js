@@ -273,6 +273,8 @@ function openProject(slug, startIndex = 0){
   $('#modalTitle').textContent = project.title;
   $('#modalMeta').innerHTML = projectMeta(project);
   $('#modalDesc').textContent = project.description || '';
+  const credit = $('#modalCredit');
+  if(credit){ credit.textContent = project.photoCredit ? `Fot. ${project.photoCredit}` : ''; credit.hidden = !project.photoCredit; }
   // Link do strony realizacji (ukryty, gdy galeria jest otwarta na tej stronie).
   const pageLink = $('#modalPage');
   if(pageLink){

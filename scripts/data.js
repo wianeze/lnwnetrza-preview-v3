@@ -15,6 +15,7 @@ window.LN_SITE = {
       "style": "Modern Classic",
       "press": ["elle-bernardynska"],
       "cover": "assets/projects/bernardynska/cover.webp",
+      "photoCredit": "Piotr Kunc Foto",
       "description": "Apartament na wynajem w samym sercu Wrocławia, zaprojektowany w stylu Modern Classic.",
       "images": [
         "assets/projects/bernardynska/cover.webp",
@@ -36,6 +37,7 @@ window.LN_SITE = {
       "style": "Japandi",
       "press": ["elle-2026"],
       "cover": "assets/projects/nowoczesna-stodola/cover.webp",
+      "photoCredit": "Piotr Kunc Foto",
       "description": "Salon w domu typu „nowoczesna stodoła”. Minimalistyczne wnętrze w stylu japandi, oparte na naturalnym drewnie, spokojnej kolorystyce i prostych formach.",
       "images": [
         "assets/projects/nowoczesna-stodola/cover.webp",
@@ -104,6 +106,7 @@ window.LN_SITE = {
       "area": "52 m²",
       "type": "Mieszkanie",
       "cover": "assets/projects/jodlowa-1/cover.webp",
+      "photoCredit": "Piotr Kunc Foto",
       "description": "Wnętrze niewielkiego mieszkania, w którym charakter materiałów, kolory i rozwiązania funkcjonalne tworzą spójną, codzienną przestrzeń.",
       "images": [
         "assets/projects/jodlowa-1/cover.webp",
@@ -122,6 +125,7 @@ window.LN_SITE = {
       "area": "70 m²",
       "type": "Mieszkanie na wynajem",
       "cover": "assets/projects/jodlowa-2/cover.webp",
+      "photoCredit": "Piotr Kunc Foto",
       "description": "Kompleksowy projekt trzypoziomowego mieszkania na wynajem blisko Wrocławskiego Rynku z jasną bazą, naturalnym drewnem i starannie przeprowadzonym procesem realizacji.",
       "images": [
         "assets/projects/jodlowa-2/cover.webp",
@@ -156,6 +160,7 @@ window.LN_SITE = {
       "area": "74 m²",
       "type": "Apartament",
       "cover": "assets/projects/miedzyzdroje-2/cover.webp",
+      "photoCredit": "archiwum inwestorów",
       "description": "Jasne wnętrze apartamentowe łączące przytulność, funkcjonalność i spójny standard inwestycyjny.",
       "images": [
         "assets/projects/miedzyzdroje-2/cover.webp",
@@ -170,10 +175,11 @@ window.LN_SITE = {
       "slug": "popowice-22",
       "title": "Popowice 22",
       "location": "Wrocław",
-      "year": "2024",
+      "year": "2022",
       "area": "82 m²",
       "type": "Mieszkanie",
       "cover": "assets/projects/popowice-22/cover.webp",
+      "photoCredit": "Dom w Kadrze",
       "description": "Mieszkanie z ciepłą paletą materiałów, przemyślaną zabudową i rozwiązaniami dopasowanymi do codziennego użytkowania.",
       "images": [
         "assets/projects/popowice-22/cover.webp",
@@ -186,12 +192,14 @@ window.LN_SITE = {
     },
     {
       "slug": "maly-krakow",
-      "title": "Mały Kraków",
-      "location": "",
-      "year": "",
+      "page": "kawalerka-w-krakowie",
+      "title": "Kawalerka w Krakowie",
+      "location": "Kraków",
+      "year": "2026",
       "area": "40 m²",
       "type": "Kawalerka",
       "cover": "assets/projects/maly-krakow/cover.webp",
+      "photoCredit": "Nais Kadry",
       "description": "Kawalerka 40 m² dla młodej studentki. Połączenie burgundu, błękitu i terakoty na tle neutralnej bazy kolorów.",
       "images": [
         "assets/projects/maly-krakow/cover.webp",
