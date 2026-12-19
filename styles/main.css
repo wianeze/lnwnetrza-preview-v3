@@ -536,7 +536,7 @@ body.service-preview-open{overflow:hidden;padding-right:var(--scrollbar-compensa
 .project-photo--wide{width:100%;aspect-ratio:3/2}
 .project-photo--tall{width:calc((100% - var(--g)) / 2);aspect-ratio:3/4}
 .project-photos__open{margin-top:18px;padding:0;border-top:0;border-left:0;border-right:0;background:none;cursor:pointer}
-.project-photos__credit,.project-modal__credit{margin-top:12px;font-size:12px;letter-spacing:.04em;color:var(--muted)}
+.project-modal__credit{margin-top:12px;font-size:12px;letter-spacing:.04em;color:var(--muted)}
 .project-modal__credit[hidden]{display:none}
 .project-press{background:var(--bordo-deep)}
 .project-press .section-head .eyebrow{color:var(--text-2)}
