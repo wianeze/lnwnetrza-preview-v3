@@ -185,6 +185,26 @@ window.LN_SITE = {
       ]
     },
     {
+      "slug": "maly-krakow",
+      "title": "Mały Kraków",
+      "location": "",
+      "year": "",
+      "area": "40 m²",
+      "type": "Kawalerka",
+      "cover": "assets/projects/maly-krakow/cover.webp",
+      "description": "Kawalerka 40 m² dla młodej studentki. Połączenie burgundu, błękitu i terakoty na tle neutralnej bazy kolorów.",
+      "images": [
+        "assets/projects/maly-krakow/cover.webp",
+        "assets/projects/maly-krakow/02.webp",
+        "assets/projects/maly-krakow/03.webp",
+        "assets/projects/maly-krakow/04.webp",
+        "assets/projects/maly-krakow/05.webp",
+        "assets/projects/maly-krakow/06.webp",
+        "assets/projects/maly-krakow/07.webp",
+        "assets/projects/maly-krakow/08.webp"
+      ]
+    },
+    {
       "slug": "p-jakub",
       "title": "Projekt prywatny",
       "location": "Wrocław",
